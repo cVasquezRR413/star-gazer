@@ -1,4 +1,3 @@
-
 # Star Gazer
 
 A personal tarot calendar and reading journal.
